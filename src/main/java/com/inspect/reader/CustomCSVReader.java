@@ -3,7 +3,6 @@ package com.inspect.reader;
 import com.inspect.storage.*;
 import com.opencsv.CSVReader;
 import com.opencsv.CSVReaderBuilder;
-
 import java.io.FileNotFoundException;
 import java.io.FileReader;
 import java.nio.file.Path;
